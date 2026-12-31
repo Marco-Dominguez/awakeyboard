@@ -1,0 +1,19 @@
+[package]
+name = "awakeyboard"
+version = "0.1.0"
+edition = "2024"
+description = "Simula actividad en la Mac desde la barra de menús"
+repository = "https://github.com/Marco-Dominguez/awakeyboard"
+publish = false
+
+[dependencies]
+block2 = "0.6"
+dispatch2 = "0.3"
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-foundation = "0.3"
+objc2-user-notifications = "0.3"
+
+[profile.release]
+lto = true
+strip = true
