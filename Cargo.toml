@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Simula actividad en la Mac desde la barra de menús"
 repository = "https://github.com/Marco-Dominguez/awakeyboard"
+license = "MIT"
 publish = false
 
 [dependencies]

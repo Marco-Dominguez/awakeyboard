@@ -45,3 +45,7 @@ Hace falta el certificado `awakeyboard` en el llavero; las actualizaciones que n
 2. Ejecuta `tools/test-update.sh` y `./build.sh release`, que crea el `.zip` en `target/` y actualiza el cask.
 3. Publica en GitHub una versión `vX.Y.Z` con ese `.zip`.
 4. Haz commit y push de los cambios.
+
+## Licencia
+
+[MIT](LICENSE)
